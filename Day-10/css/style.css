@@ -1,1 +1,40 @@
+/* GENERAL STYLING */
+body {
+  background-color: #FFF0F5;
+  font-family: Arial. sans-serif;
+  color: #333333;
+  margin: 0;
+  padding: 20px;
+}
 
+/* HEADING */
+h1, h2, h3 {
+    color: #800020;
+}
+
+/* PARAGRAPHS */
+p {
+  color: #333333;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* NAVIGATION LINKS */
+nav a {
+    color: #800020;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* CARDD */
+.card {
+     background-color: #FFFFFF;
+     padding: 20px;
+     border-radius: 15px;
+}
+
+/* MAIN TITLE */
+#main-title {
+     text-tranform: uppercase;
+}
+  
