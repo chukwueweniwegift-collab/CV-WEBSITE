@@ -15,6 +15,11 @@ p {
   line-height: 1.6;
 }
 
+/* INTRODUCTION PARAGRAPH */
+.intro {
+  color: #0b2a67
+}
+
 /* NAVIGATION LINKS */
 nav a {
     text-decoration: none;
@@ -29,4 +34,7 @@ nav a {
 #main-title {
      text-tranform: uppercase;
 }
-  
+
+
+
+
