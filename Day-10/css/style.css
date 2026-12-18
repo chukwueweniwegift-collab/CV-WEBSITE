@@ -1,15 +1,11 @@
 /* GENERAL STYLING */
 body {
-  background-color: #FFF0F5;
-  font-family: Arial. sans-serif;
-  color: #333333;
-  margin: 0;
-  padding: 20px;
+  background-color: #f4f7fb;
 }
 
 /* HEADING */
 h1, h2, h3 {
-    color: #800020;
+    color: #0b2a6b;
 }
 
 /* PARAGRAPHS */
@@ -21,16 +17,12 @@ p {
 
 /* NAVIGATION LINKS */
 nav a {
-    color: #800020;
     text-decoration: none;
-    font-weight: bold;
 }
 
-/* CARDD */
+/* CARD */
 .card {
-     background-color: #FFFFFF;
-     padding: 20px;
-     border-radius: 15px;
+     background-color: white;
 }
 
 /* MAIN TITLE */
