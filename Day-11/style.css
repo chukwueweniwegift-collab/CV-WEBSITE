@@ -13,4 +13,5 @@ h1 {
 body {
    color: purple;
    font-family: Arial, sans-serif;
+   border: 2px solid black;
 }
