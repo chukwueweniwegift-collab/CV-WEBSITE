@@ -1,6 +1,17 @@
 
 body {
-   color: purple;
-   font-family: Arial, sans-serif;
-   border: 2px solid red;
+    color: purple;
+    font-family: Arial, sans-serif;
+    border: 2px solid red;
 }
+
+
+/*
+Specificity scores:
+
+1. h1 = 0, 0, 0, 1
+2. .heading = 0, 0, 1, 0
+3. #title = 0, 0, 1, 0
+4. body = 0, 0, 0, 1
+5. .box = 0, 0, 1, 0
+*/
