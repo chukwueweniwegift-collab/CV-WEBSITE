@@ -1,17 +1,6 @@
-h1 {
-   color: blue;
-}
-
-.heading {
-   color: red;
-}
-
-#title {
-   color: red;
-}
 
 body {
    color: purple;
    font-family: Arial, sans-serif;
-   border: 2px solid black;
+   border: 2px solid red;
 }
