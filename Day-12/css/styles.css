@@ -41,4 +41,19 @@ nav a {
      text-tranform: uppercase;
 }
 
+/* COLOR PALETTE */
+:root {
+  --main-color: #172D5A;
+  --accent-color: rgb (98, 55, 127);
+  --light-color: hsl (270, 33%, 92%);
+  --background-color: #F5F6FA;
+  --text-color: #333333;
+  --White: White;
+}
+
+/* GENERAL BODY STYLING */
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: 'Open Sans'
 
