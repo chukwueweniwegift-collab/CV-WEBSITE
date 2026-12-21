@@ -154,7 +154,7 @@ section {
 }
 
 .hero h1 {
-  color: white;
+  color: var(--white);
   font-size: 3rem;
   font-weight: bold;
   text-tranform: uppercase;
@@ -163,7 +163,7 @@ section {
 }
 
 . hero p {
-  color: white;
+  color: var(--white);
   font-size: 1.3rem;
   line-height: 1.6;
   text-align: center;
@@ -178,7 +178,7 @@ section {
 }
 
 .hero nav a {
-  color: white;
+  color: var(--white);
   text-decoration: none;
   font-size: 1.2rem;
   font-weight:600;
