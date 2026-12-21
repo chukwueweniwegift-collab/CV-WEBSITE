@@ -139,8 +139,24 @@ section {
 
 /* HERO SECTION */
 .hero {
+  background-color: #4A0A12;
   background-image: url("../images/hero.jpg"); 
   background-size: cover;
   background-position: center;
-  color: var(--white);
+  color: white;
   padding: 40px;
+}
+
+.hero h1 {
+  color: white;
+}
+
+. hero p {
+  color: white;
+}
+
+.hero nav a {
+  color: white;
+}
+  
+
