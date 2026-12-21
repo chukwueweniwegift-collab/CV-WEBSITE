@@ -26,6 +26,8 @@ body {
   height: 130px;
   border-radius: 50%;
   object-fit: cover;
+  transform: scale(1);
+  clip-path: circle(49%);
   border-radius: 3px solid #800020;
 }
 
