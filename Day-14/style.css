@@ -1,1 +1,10 @@
-
+.practice-box {
+  width: 200px
+  height: 100px
+  background-color: purple;
+  color: white;
+  padding: 20px;
+  position: relative;
+  top: 20px;
+  left: 30px;
+}
