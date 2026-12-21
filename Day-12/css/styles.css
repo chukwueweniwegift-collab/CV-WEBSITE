@@ -160,7 +160,7 @@ section {
   margin-bottom: 20px;
 }
 
-. hero p {
+  .hero p {
   color: white;
   font-size: 1.3rem;
   line-height: 1.6;
@@ -187,3 +187,8 @@ section {
    text-decoration: underline; 
 }
 
+figure {
+   margin: 0 auto;
+   width: fit-content;
+   text-align: center;
+}
