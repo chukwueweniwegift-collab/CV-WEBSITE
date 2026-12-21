@@ -1,1 +1,42 @@
+/* GENERAL STYLING */
+body {
+  background-color: #f4f7fb;
+}
 
+/* HEADING */
+h1, h2, h3 {
+    color: #0b2a6b;
+}
+
+/* PARAGRAPHS */
+p {
+  color: #333333;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* INTRODUCTION PARAGRAPH */
+.intro {
+  color: #0b2a67
+}
+
+a {
+  color: #0066cc;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* NAVIGATION LINKS */
+nav a {
+    text-decoration: none;
+}
+
+/* CARD */
+.card {
+     background-color: white;
+}
+
+/* MAIN TITLE */
+#main-title {
+     text-tranform: uppercase;
+}
