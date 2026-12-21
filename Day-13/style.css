@@ -16,7 +16,7 @@ body {
   max-width: 500px;
   margin: 20px auto;
   padding: 30px;
-  border: 20px solid #263b70;
+  border: 20px solid #800020;
   border-radius: 15px;
   text-align: center;
 }
@@ -26,11 +26,11 @@ body {
   height: 130px;
   border-radius: 50%;
   object-fit: cover;
-  border-radius: 3px solid #263b70;
+  border-radius: 3px solid #800020;
 }
 
 h1 {
-  color: #263b70;
+  color: #800020;
   font-size: 24px;
 }
 
@@ -45,7 +45,7 @@ h1 {
 
 .links a {
   display: inline-block;
-  background-color: #263b70;
+  background-color: #800020;
   color: white;
   padding: 10px 15px;
   margin: 5px;
@@ -68,7 +68,7 @@ section {
 }
 
 section h2 {
-  color: #263b70;
+  color: #800020;
 }
 
 section p,
