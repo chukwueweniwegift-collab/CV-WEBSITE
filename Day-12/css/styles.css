@@ -115,6 +115,32 @@ a:hover {
   }
 
 /* MAIN TITLE */
+#main-title {
+  color: var(--main-color);
+  text-tranform: uppercase;
+  text-align: center;
+}
 
+/* CARD STYLING */
+.card {
+  background-color: var(--light-color);
+  border: 2px solid var(--accent-color);
+  padding: 20px;
+  border-radius: 10px;
+}
 
+/* CONTENT SECTIONS */
+section {
+  background-color: var(--white)
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+}
 
+/* HERO SECTION */
+.hero {
+  background-image: url("../images/hero.jpg")
+  background-size: cover;
+  background-position: center;
+  color: var(--white);
+  padding: 40px;
