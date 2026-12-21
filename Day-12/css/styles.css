@@ -139,7 +139,7 @@ section {
 
 /* HERO SECTION */
   .hero {
-  background-color: linear-gradient(135deg, #172D5A, #62377F);
+  background-color: ("../images/hero.jpg");
   background-size: cover;
   background-position: center;
   color: #ffffff;
