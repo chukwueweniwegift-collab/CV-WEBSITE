@@ -55,5 +55,66 @@ nav a {
 body {
     background-color: var(--background-color);
     color: var(--text-color);
-    font-family: 'Open Sans'
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* GENERAL HEADINGS */
+h1, h2, h3 {
+   color: var(--main-color);
+   font-family: 'Montserrat', Georgia, serif;
+   font-weight: 700;
+   letter spacing: 1px;
+}
+
+/* MAIN HEADING */
+h1 {
+   font-size: 2.5rem;
+   text-transform: uppercase;
+}
+
+/* SECONDARY HEADINGS */
+h2 {
+   font-size: 2rem;
+   text-tranform: capitalize;
+}
+
+h3 {
+   font-size: 1.5rem;
+}
+
+/* PARAGRAPHS */
+p {
+  color: var(--text-color)
+  font-size: 1 rem;
+  line-height: 1.8;
+  text-align: left;
+}
+
+/* INTRODUCTION */
+.intro {
+  color: var(--text-color)
+  text-align: justify;
+  letter-spacing: 0.3px;
+}
+
+/* GENERAL LINKS */
+a {
+  color: var(--accent-color)
+  text-decoration: none;
+  font-weight:600;
+}
+  
+a:hover {
+  color: var(--main-color)
+  text-decoration: underline;
+  }
+
+/* MAIN TITLE */
+
+
 
