@@ -139,7 +139,7 @@ section {
 
 /* HERO SECTION */
 .hero {
-  background-color: linear-gradient (135deg, #172D5A, #62377F); 
+  background-color: linear-gradient (135deg, #172D5A, #62377F) !important; 
   background-size: cover;
   background-position: center;
   color: var(--white);
@@ -153,7 +153,7 @@ section {
 }
 
 .hero h1 {
-  color: white;
+  color: white !important;
   font-size: 3rem;
   font-weight: bold;
   text-tranform: uppercase;
@@ -162,7 +162,7 @@ section {
 }
 
 . hero p {
-  color: white;
+  color: white !important;
   font-size: 1.3rem;
   line-height: 1.6;
   text-align: center;
@@ -177,14 +177,14 @@ section {
 }
 
 .hero nav a {
-  color: white;
+  color: white !important;
   text-decoration: none;
   font-size: 1.2rem;
   font-weight:600;
 }
 
 .hero nav a:hover {
-   color: var(--light-color);
+   color: var(--light-color)!important;
    text-decoration: underline; 
 }
 
