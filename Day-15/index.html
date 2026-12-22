@@ -3,28 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Day 15: Flexbox</title>  
+  <title>Day 15: Flexbox - Soma's Web</title>  
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <nav class="navbar">
-    <h2>My Portfolio</h2>
+  <header class="navbar">
+    <a href="#" class="logo">Soma's Web</a>
+   <nav aria-label="Primary Navigation">
     <ul>
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#services">Services</a></li>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="services">Services</a></li>
+      <li><a href="practice">Lab</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
+ </header>
 
-  <header class="hero" id="home">
-    <h1>Welcome to my Portfolio</h1>
-  </header>
-   <section class="services" id="services">
-    <div class="service-card">Frontend & Layout help</div>
-    <div class="service-card">Hairstyling</div>
-    <div class="service-card">Tutoring</div>
+  <section id="hero" class="hero">
+    <div class="hero-content">
+    <h1>Building Clean Layouts with Flexbox</h1>
+    <p>Responsive navigations, centered headers, and flexible service cards for my CV Website. </p>
+    </div>
+  </section>
+
+  
+   <section id="services" class="section">
+     <h2>Services</h2>
+     <div class="services">
+     <article class="service-card">
+      <h3>Web Design</h3>
+       
     
    </section> 
 </body>
