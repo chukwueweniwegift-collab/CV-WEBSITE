@@ -43,6 +43,17 @@
   font-size: 16px;
 }
 
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: purple;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  z-index: 100;
+}
+  
 body {
   min-height: 200vh; /* makes the page scroll */
 }
