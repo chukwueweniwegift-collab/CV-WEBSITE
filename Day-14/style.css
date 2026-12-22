@@ -26,3 +26,19 @@
   color: white;
   padding: 5px 10px;
 }
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #0b2a6b;
+  padding: 15px;
+  display: flex;
+  justify-content: space-around;  
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
