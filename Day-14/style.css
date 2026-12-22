@@ -42,3 +42,7 @@
   text-decoration: none;
   font-size: 16px;
 }
+
+body {
+  min-height: 200vh; /* makes the page scroll */
+}
