@@ -11,6 +11,8 @@
   padding: 20px;
   background-color: #19122b;
   color: white;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 .navbar ul {
@@ -22,4 +24,25 @@
 .navbar a {
   color: white;
   text-decoration: none;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  text-align: center;
+}
+
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.service-card {
+  flex: 1 1 250px;
+  padding: 20px;
+  border: 2px solid #19122b;
 }
