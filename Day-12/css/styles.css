@@ -212,17 +212,12 @@ figure {
   width: 100%
   height: 200px;
   object-fit: cover;
-  border-radius: 12px;
-}
-
-
-.gallery .featured {
-   grid-column: span 2;
+  border-radius: 10px;
 }
 
 @meadia (max-width: 500px) {
   .gallery. featured {
-    grid-column: span 1;
+    grid-column: span 2;
   }
 }
 
