@@ -23,7 +23,7 @@ header h1 {
 
 .gallery {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
   gap: 16px;
 }
 
@@ -34,8 +34,10 @@ header h1 {
   border-radius: 10px;
 }
 
-.gallery.featured {
+@media (min-width: 500px) {
+.gallery .featured {
  grid-column: span 2;
+ }
 }
 
 footer {
