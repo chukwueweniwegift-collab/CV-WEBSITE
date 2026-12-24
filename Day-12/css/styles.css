@@ -216,11 +216,14 @@ figure {
 }
 
 @media (min-width: 500px) {
-  .gallery. featured {
+  .gallery .featured {
     grid-column: span 2;
   }
 }
 
+footer {
+  padding: 0 22px;
+}
 
 
 
