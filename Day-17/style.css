@@ -46,6 +46,26 @@ footer {
   padding: 15px;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Mobile navbar */
+.navbar ul {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  padding: 0;
+  gap: 12px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #4b0082;
+  font-weight: bold;
+}
+
 /* Tablet and up */
 @media (min-width: 768px) {
   .gallery {
@@ -68,20 +88,9 @@ footer {
   margin: 0 auto;
   padding: 20px;
  }
+body {
+  font-size: 1.125rem;
+ }
 }
 
-/* Mobile navbar */
-.navbar ul {
-  display: flex;
-  flex-direction: column;
-  list-style: none;
-  padding: 0;
-  gap: 12px;
-}
-
-.navbar a {
-  text-decoration: none;
-  color: #4b0082;
-  font-weight: bold;
-}
 
