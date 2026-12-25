@@ -42,33 +42,6 @@ nav a {
 }
 
 
-.navbar {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  display: flex;
-  justify-content: space-around;
-  padding: 15px;
-  background-color: #800020;
-}
-
-.navbar a {
-  color: white;
-  text-decoration: none;
-}
-
-.back-to-top {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  z-index: 100;
-  padding: 10px 15px;
-  border: 2px solid white;
-  border-radius: 8px;
-  background-color: #800020;
-  color: white;
-  text-decoration: none;
-  
 /* COLOR PALETTE */
 :root {
   --main-color: #610F1F;
