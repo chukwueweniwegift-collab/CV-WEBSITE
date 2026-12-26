@@ -225,13 +225,15 @@ figure {
 :root {
   --primary-color: #800020;
   --secondary-color: #F4C2C2;
-  --text-color: #ffffff;
+  --text-color: #333333;
 }
   
 
 .btn {
  background-color: var(--primary-color);
- color: var(--text-color);
+ margin-top: 12px;
+ text-decoration: none;
+ color: #ffffff;
  padding: 12px 24px;
  border: none;
  border-radius: 8px;
