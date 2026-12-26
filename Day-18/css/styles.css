@@ -222,7 +222,7 @@ figure {
   }
 }
 
-.root {
+:root {
   --primary-color: #800020;
   --secondary-color: #F4C2C2;
   --text-color: #ffffff;
@@ -252,7 +252,7 @@ figure {
 } 
   
 .card {
-  transition: tranform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .card:hover {
