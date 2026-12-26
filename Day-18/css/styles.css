@@ -245,6 +245,12 @@ figure {
   transform: translateY(-3px)
 }
 
+.btn:active {
+  transform: scale(0.97);
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+} 
+  
 .cards {
   transition: tranform 0.3s ease, box-shadow 0.3s ease;
 }
