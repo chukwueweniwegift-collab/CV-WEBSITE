@@ -222,9 +222,40 @@ figure {
   }
 }
 
+.root {
+  --primary-color: #800020;
+  --secondary-color: #F4C2C2;
+  --text-color: #ffffff;
+}
+  
 
+.btn {
+ background-color: var(--primary-color);
+ color: var(--text-color);
+ padding: 12px 24px;
+ border: none;
+ border-radius: 8px;
+ cursor: pointer;
+ transition: background-color 0.3s ease, transform 0.3s ease;
+}
 
+.btn:hover {
+  background-color: var(--secondary-color);
+  Color: var(--primary-color;
+  transform: translateY(-3px)
+}
 
+.cards {
+  transition: tranform 0.3s ease, box-shadow 0.3s ease;
+}
 
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(128, 0, 32, 0.2);
+}
 
+.btn:focus-visible {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 4px;
+}
   
