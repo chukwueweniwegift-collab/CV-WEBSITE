@@ -230,6 +230,7 @@ figure {
   
 
 .btn {
+ display: inline-block;
  background-color: var(--primary-color);
  margin-top: 24px;
  text-decoration: none;
