@@ -76,7 +76,7 @@ h1, h2, h3 {
 h1 {
    font-size: 2.5rem;
    text-transform: uppercase;
-}
+}⁸
 
 /* SECONDARY HEADINGS */
 h2 {
@@ -241,8 +241,8 @@ figure {
 
 .btn:hover {
   background-color: var(--secondary-color);
-  Color: var(--primary-color;
-  transform: translateY(-3px)
+  Color: var(--primary-color);
+  transform: translateY(-3px);
 }
 
 .btn:active {
@@ -251,7 +251,7 @@ figure {
   color: var(--primary-color);
 } 
   
-.cards {
+.card {
   transition: tranform 0.3s ease, box-shadow 0.3s ease;
 }
 
